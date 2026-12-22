@@ -1,0 +1,6 @@
+{
+  "name": "DistriSync ERP - Sales & Distribution Management Portal",
+  "description": "Multi-tier enterprise sales force automation and distribution management portal with role-based dashboards for Super Admin, Admin, Distributor, and Sales Executive.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

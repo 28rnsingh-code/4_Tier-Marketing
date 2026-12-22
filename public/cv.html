@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul N. Singh - Curriculum Vitae</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            line-height: 1.5; 
+            color: #222; 
+            margin: 0; 
+            padding: 35px 40px; 
+            background: #f8fafc; 
+        }
+        .container { 
+            max-width: 820px; 
+            margin: 0 auto; 
+            background: #fff; 
+            padding: 40px 45px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06); 
+            position: relative;
+        }
+        .action-bar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+            gap: 10px;
+        }
+        .btn-download {
+            background-color: #0055aa;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 2px 5px rgba(0,85,170,0.25);
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+        .btn-download:hover {
+            background-color: #003d7a;
+            transform: translateY(-1px);
+        }
+        .btn-download:active {
+            transform: translateY(0);
+        }
+        h1 { 
+            text-align: center; 
+            margin: 0 0 5px 0; 
+            font-size: 26px; 
+            color: #0055aa; 
+            letter-spacing: 0.5px; 
+            text-transform: uppercase; 
+            font-weight: 700;
+        }
+        .contact-info { 
+            text-align: center; 
+            font-size: 13.5px; 
+            color: #555; 
+            margin-bottom: 5px; 
+        }
+        .contact-info a { 
+            color: #0055aa; 
+            text-decoration: none; 
+            font-weight: 500;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        h2 { 
+            font-size: 14px; 
+            text-transform: uppercase; 
+            border-bottom: 1.5px solid #0055aa; 
+            margin: 20px 0 10px 0; 
+            padding-bottom: 3px; 
+            color: #0055aa; 
+            letter-spacing: 0.5px; 
+            font-weight: 700;
+        }
+        .item-group { 
+            margin-bottom: 14px; 
+        }
+        .row-prime { 
+            display: flex; 
+            justify-content: space-between; 
+            font-weight: bold; 
+            font-size: 14px; 
+            color: #111; 
+        }
+        .row-sub { 
+            display: flex; 
+            justify-content: space-between; 
+            font-style: italic; 
+            font-size: 13px; 
+            color: #555; 
+            margin-bottom: 4px; 
+        }
+        ul { 
+            margin: 0; 
+            padding-left: 20px; 
+            font-size: 13.5px; 
+        }
+        li { 
+            margin-bottom: 4px; 
+            color: #333; 
+        }
+        p { 
+            margin: 0 0 8px 0; 
+            font-size: 13.5px; 
+            color: #333; 
+        }
+        .profile-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 6px 20px; 
+            font-size: 13.5px; 
+        }
+        @media print { 
+            body { 
+                padding: 0; 
+                background: #fff; 
+            } 
+            .container { 
+                max-width: 100%; 
+                padding: 10px 20px; 
+                box-shadow: none; 
+                border-radius: 0;
+            } 
+            .action-bar { 
+                display: none !important; 
+            }
+            h2 {
+                color: #0055aa !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            h1 {
+                color: #0055aa !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- PDF Download / Print Action Button -->
+    <div class="action-bar">
+        <button class="btn-download" onclick="window.print()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download CV (PDF)
+        </button>
+    </div>
+
+    <h1>RAHUL N. SINGH</h1>
+    <div class="contact-info">
+         Bhandup (West), Mumbai - 400078 | +91-9004848984 | <a href="mailto:28r.n.singh@gmail.com">28r.n.singh@gmail.com</a>
+    </div>
+    <div class="contact-info">
+         Current City: Greater Noida, Gautam Buddha Nagar - 201306 | Phone: +91-9315075165
+    </div>
+
+    <h2>Professional Summary</h2>
+    <p>Results-driven Professional with over 8+ years of comprehensive experience spanning Operations Management, B2B/B2C Marketing, Enterprise Systems Architecture, Supply Chain Distribution, and Client Support. Demonstrated expertise in architecting 4-tier distribution ERP workflows, driving multi-region sales channels, streamlining logistics, and leading cross-functional teams.</p>
+
+    <h2>Core Competencies</h2>
+    <ul>
+        <li><strong>Enterprise Systems & Architecture:</strong> Multi-Tier Distribution ERP (Super Admin, Regional Hubs, Distributors, Field SFA), Role-Based Access Controls, Workflow Automation.</li>
+        <li><strong>Operations & Supply Chain:</strong> Inventory Reconciliation, Primary & Secondary Sales Tracking, Warehouse Node Management, Vendor Negotiations.</li>
+        <li><strong>Sales & Marketing:</strong> B2B Corporate Outreach, Client Relationship Management (CRM), Hyper-Local Market Research, Retail Beat Planning.</li>
+        <li><strong>Technical Proficiency:</strong> Data Schema Design, Localization & XML Engineering, GST/Tax Workflow Logic, Client Technical Support.</li>
+    </ul>
+
+    <h2>Key Projects & Enterprise Systems</h2>
+    <div class="item-group">
+        <div class="row-prime"><span>DistriSync Enterprise - Multi-Tier Sales & Distribution ERP</span><span>Architect & Lead</span></div>
+        <div class="row-sub"><span>Cloud-Based Enterprise Distribution Platform (FMCG, Pharma, Agro, Beverages)</span><span>2024 - Present</span></div>
+        <ul>
+            <li>Architected and conceptualized a comprehensive 4-tier synchronized distribution ERP connecting <strong>Super Admin (HQ)</strong>, <strong>State Admin (Regional Hubs)</strong>, <strong>Distributor Portal (Wholesale/Billing)</strong>, and <strong>Field Sales Executive App (Mobile SFA)</strong>.</li>
+            <li>Engineered end-to-end data schemas covering primary & secondary order booking, GSTIN tax splitting (IGST/CGST/SGST), batch/expiry tracking, minimum order quantities (MOQ), and territory beat routing.</li>
+            <li>Designed interactive role simulators, real-time credit balance validations, automated tax invoicing engines, and WhatsApp order/dispatch broadcast systems for streamlined field execution.</li>
+            <li>Configured tailored compliance workflows for multiple high-velocity sectors including FMCG, Pharmaceuticals (Drug License validation), Beverages (Crate balances), and Paints/Hardware (Tiered pricing).</li>
+        </ul>
+    </div>
+
+    <h2>Professional Experience</h2>
+    <div class="item-group">
+        <div class="row-prime"><span>Nalanda Living Hostel & Dronacharya Campus</span><span>Greater Noida</span></div>
+        <div class="row-sub"><span>Hostel Manager & Business Partner</span><span>3 Years</span></div>
+        <ul>
+            <li>Boosted occupancy rates by 25% year-over-year by deploying targeted digital student housing campaigns.</li>
+            <li>Reduced operational overhead by 15% through structural vendor renegotiations and optimized utility resource management.</li>
+            <li>Achieved a 92% student satisfaction rating by introducing an automated, digital grievance ticketing system.</li>
+            <li>Supervised a 12-person cross-functional team handling security, maintenance, administration, and catering operations.</li>
+        </ul>
+    </div>
+
+    <div class="item-group">
+        <div class="row-prime"><span>M.K.Singh Enterprises</span><span>Multi-Region</span></div>
+        <div class="row-sub"><span>Marketing Specialist</span><span>3 Years</span></div>
+        <ul>
+            <li>Spearheaded the regional product launch of high-demand consumer goods, coordinating go-to-market strategies that achieved 100% retail penetration within target local zones.</li>
+            <li>Expanded the retail distribution network by 35% across 4 tier-2/tier-3 cities by onboarding 50+ new wholesale distributors.</li>
+            <li>Optimized supply chain logistics efficiency by 20%, cutting transit delays between warehouse nodes and field markets.</li>
+            <li>Conducted 100+ hyper-local field market research campaigns to align product placement with local market trends.</li>
+        </ul>
+    </div>
+
+    <div class="item-group">
+        <div class="row-prime"><span>INCIF Technologies Pvt. Ltd.</span><span>Mumbai</span></div>
+        <div class="row-sub"><span>Marketing Head & Client Support</span><span>1.5 Years</span></div>
+        <ul>
+            <li>Generated a 40% increase in inbound qualified B2B leads by restructuring the company’s digital outreach framework.</li>
+            <li>Elevated client retention rates by 18% through the establishment of a dedicated 24/7 technical client support workflow.</li>
+            <li>Successfully closed 15+ corporate partnerships, expanding market footprint within the enterprise tech landscape.</li>
+            <li>Maintained a consistent CSAT score above 4.5/5 across all handled tech support accounts.</li>
+        </ul>
+    </div>
+
+    <div class="item-group">
+        <div class="row-prime"><span>Lionbridge Technologies</span><span>Mumbai</span></div>
+        <div class="row-sub"><span>XML Production Associate & Localization Engineer</span><span>9 Months</span></div>
+        <ul>
+            <li>Maintained a 99.8% data accuracy rate while structuring complex XML localized files for fortune-500 global clients.</li>
+            <li>Accelerated product delivery timelines by 12% by automating repetitive validation scripts inside text editors.</li>
+            <li>Resolved 300+ localization and encoding bugs, ensuring seamless software internationalization across target platforms.</li>
+        </ul>
+    </div>
+
+    <h2>Academic Background</h2>
+    <div class="item-group">
+        <div class="row-prime"><span>B.Sc. in Information Technology (T.Y.BSc.IT)</span><span>2012</span></div>
+        <div class="row-sub"><span>Mumbai University</span><span>Passed</span></div>
+    </div>
+    <div class="item-group">
+        <div class="row-prime"><span>Higher Secondary Certificate (HSC) - Science</span><span>2009</span></div>
+        <div class="row-sub"><span>Maharashtra State Board</span><span>Passed</span></div>
+    </div>
+    <div class="item-group">
+        <div class="row-prime"><span>Secondary School Certificate (SSC)</span><span>2007</span></div>
+        <div class="row-sub"><span>Maharashtra State Board</span><span>Passed</span></div>
+    </div>
+
+    <h2>Academic Project</h2>
+    <div class="row-prime"><span>Student Management System</span><span>T.Y.BSc.IT Academic Project</span></div>
+    <p style="margin-top: 3px; font-style: italic; color: #555;">Environment: MS Visual Studio 2010 (Front End), MS SQL Server 2008 (Back End)</p>
+
+    <h2>Personal Profile</h2>
+    <div class="profile-grid">
+        <div><strong>Date of Birth:</strong> 28 December 1991</div>
+        <div><strong>Nationality:</strong> Indian</div>
+        <div><strong>Languages Known:</strong> English, Hindi</div>
+        <div><strong>Marital Status:</strong> Single</div>
+    </div>
+
+    <h2>Declaration</h2>
+    <p>I hereby declare that all statements made in this application are true, complete, and correct to the best of my knowledge and belief.</p>
+    <div class="row-prime" style="margin-top: 20px;">
+        <span><strong>Place:</strong> Greater Noida, Gautam Buddha Nagar</span>
+        <span><strong>Name:</strong> Rahul N. Singh</span>
+    </div>
+</div>
+</body>
+</html>
